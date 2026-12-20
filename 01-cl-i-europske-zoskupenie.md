@@ -72,7 +72,7 @@ Podľa odseku 1 je zoskupenie so sídlom v Slovenskej republike **právnickou os
 
 Zoskupenie sa **zapisuje do obchodného registra**. Poznámka pod čiarou [9] odkazuje na zákon č. 29/2026 Z. z. o obchodnom registri a o zmene a doplnení niektorých zákonov (zákon o obchodnom registri), ktorým bol tento zákon podľa Slov-Lexu menený s účinnosťou od 17. 8. 2026. Zápis má podľa § 4 ods. 2 **konštitutívne účinky** – zoskupenie vzniká dňom zápisu.
 
-Odsek 2 ustanovuje povinnú zložku obchodného mena: musí obsahovať označenie **„európske zoskupenie hospodárskych záujmov“** alebo skratku **„EZHZ“**. Dodatok chráni tretie osoby, ktoré z obchodného mena musia rozpoznať, že jednajú s osobitnou nadnárodnou formou spolupráce, a nie s obchodnou spoločnosťou. Zákon neurčuje, či má dodatok stáť na začiatku alebo na konci obchodného mena; rozhodujúce je, aby bol jeho súčasťou. Ak by obchodné meno označenie neobsahovalo, registrový súd by návrh na zápis nemohol vyhovieť.
+Odsek 2 ustanovuje povinnú zložku obchodného mena: musí obsahovať označenie **„európske zoskupenie hospodárskych záujmov“** alebo skratku **„EZHZ“**. Dodatok chráni tretie osoby, ktoré z obchodného mena musia rozpoznať, že majú do činenia s osobitnou nadnárodnou formou spolupráce, a nie s obchodnou spoločnosťou. Zákon neurčuje, či má dodatok stáť na začiatku alebo na konci obchodného mena; rozhodujúce je, aby bol jeho súčasťou. Ak by obchodné meno označenie neobsahovalo, registrový súd by návrhu na zápis nemohol vyhovieť.
 
 Príklad: Obchodné meno „Danubia Logistics EZHZ“ požiadavke § 2 ods. 2 vyhovuje; obchodné meno „Danubia Logistics, združenie“ nie, pretože neobsahuje ani úplné označenie, ani zákonom predpísanú skratku.
 
